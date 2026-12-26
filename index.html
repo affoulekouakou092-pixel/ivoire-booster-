@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ivoire Booster aide les entreprises, commerçants et créateurs à développer leur visibilité en ligne.">
+<title>Ivoire Booster — Plus de visibilité, plus de clients</title>
+<style>
+:root{--navy:#101a35;--blue:#315efb;--gold:#f4b942;--light:#f5f7fc;--ink:#17213b;--muted:#667085}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:white;line-height:1.55}
+header{background:var(--navy);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.3px}.logo span{color:var(--gold)}
+nav a{color:#e9edff;text-decoration:none;margin-left:18px;font-size:.95rem}
+.hero{padding:70px 6%;background:linear-gradient(135deg,#101a35,#243e8a);color:white;display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.08;margin:0 0 20px}.hero p{font-size:1.1rem;color:#dce4ff;max-width:650px}
+.tag{display:inline-block;background:#ffffff18;border:1px solid #ffffff35;padding:7px 12px;border-radius:30px;font-size:.85rem;margin-bottom:18px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:13px 20px;background:var(--gold);color:#17213b;font-weight:700;text-decoration:none;cursor:pointer}
+.hero-card{background:white;color:var(--ink);padding:25px;border-radius:18px;box-shadow:0 15px 40px #0003}.hero-card h3{margin-top:0}.hero-card li{margin:9px 0}
+section{padding:55px 6%}.section-title{text-align:center;max-width:700px;margin:0 auto 32px}.section-title h2{font-size:2rem;margin:0 0 10px}.section-title p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid #e4e8f0;border-radius:15px;padding:24px;background:white}.card h3{margin-top:0}.price{font-size:1.7rem;font-weight:800;color:var(--blue)}.card ul{padding-left:20px;color:var(--muted)}.highlight{border:2px solid var(--blue);box-shadow:0 8px 25px #315efb12}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{background:var(--light);padding:22px;border-radius:14px}.number{display:inline-grid;place-items:center;width:35px;height:35px;border-radius:50%;background:var(--blue);color:white;font-weight:bold}
+form{max-width:700px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:15px;background:var(--light);padding:25px;border-radius:16px}label{font-weight:700;font-size:.92rem}input,select,textarea{width:100%;padding:12px;border:1px solid #cfd6e5;border-radius:9px;margin-top:6px;font:inherit;background:white}textarea{min-height:100px;resize:vertical}.full{grid-column:1/-1}form button{grid-column:1/-1}
+footer{background:var(--navy);color:#dce4ff;padding:25px 6%;text-align:center}footer small{color:#aeb9dc}
+@media(max-width:760px){header{flex-wrap:wrap}nav a{margin:0 12px 0 0}.hero{grid-template-columns:1fr;padding-top:48px}.cards,.steps{grid-template-columns:1fr}form{grid-template-columns:1fr}.full,form button{grid-column:auto}section{padding:42px 5%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">IVOIRE <span>BOOSTER</span> 🇨🇮</div>
+  <nav><a href="#services">Services</a><a href="#fonctionnement">Comment ça marche</a><a href="#commander">Commander</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <span class="tag">Visibilité • Publicité • Développement commercial</span>
+      <h1>Plus de visibilité.<br>Plus de clients.</h1>
+      <p>Ivoire Booster accompagne les commerçants, entrepreneurs et créateurs dans leur promotion en ligne, avec des services simples et adaptés au marché ivoirien.</p>
+      <a class="btn" href="#commander">Demander une promotion</a>
+    </div>
+    <div class="hero-card">
+      <h3>Faites connaître votre activité</h3>
+      <ul><li>Promotion de publications et offres</li><li>Création de contenus publicitaires</li><li>Accompagnement des pages sociales</li><li>Campagnes pour commerces et marques</li></ul>
+      <p><strong>Des offres claires, un suivi transparent.</strong></p>
+    </div>
+  </div>
+  <section id="services">
+    <div class="section-title"><h2>Nos offres de lancement</h2><p>Tarifs de test à ajuster selon les prestations, les résultats et les coûts réels.</p></div>
+    <div class="cards">
+      <div class="card"><h3>Pack Découverte</h3><div class="price">2 000 FCFA</div><p>Pour présenter une offre ou une publication.</p><ul><li>Conseil de présentation</li><li>Préparation de la promotion</li><li>Compte rendu de commande</li></ul><a class="btn" href="#commander">Choisir ce pack</a></div>
+      <div class="card highlight"><h3>Pack Visibilité</h3><div class="price">8 000 FCFA</div><p>Pour mettre en avant plusieurs contenus.</p><ul><li>Jusqu'à 5 contenus préparés</li><li>Conseils de diffusion</li><li>Suivi de campagne convenu</li></ul><a class="btn" href="#commander">Choisir ce pack</a></div>
+      <div class="card"><h3>Pack Entreprise</h3><div class="price">25 000 FCFA</div><p>Pour les entreprises qui communiquent régulièrement.</p><ul><li>Calendrier de contenus</li><li>Création de visuels simples</li><li>Accompagnement mensuel</li></ul><a class="btn" href="#commander">Choisir ce pack</a></div>
+    </div>
+    <p style="text-align:center;color:#667085;font-size:.85rem;margin-top:20px">Ivoire Booster ne garantit pas un nombre précis de vues, d'abonnés ou de ventes. Les campagnes payantes sur les plateformes sont facturées séparément si nécessaire.</p>
+  </section>
+  <section id="fonctionnement" style="background:var(--light)">
+    <div class="section-title"><h2>Comment ça marche ?</h2><p>Un parcours simple pour passer de votre idée à une campagne.</p></div>
+    <div class="steps">
+      <div class="step"><span class="number">1</span><h3>Vous expliquez votre besoin</h3><p>Choisissez une offre et partagez votre publication ou votre activité.</p></div>
+      <div class="step"><span class="number">2</span><h3>Nous confirmons la prestation</h3><p>Vous recevez le prix, les modalités et le délai avant de valider.</p></div>
+      <div class="step"><span class="number">3</span><h3>La campagne est lancée</h3><p>Nous réalisons le service convenu et vous communiquons le suivi disponible.</p></div>
+    </div>
+  </section>
+  <section id="commander">
+    <div class="section-title"><h2>Demander une commande</h2><p>Remplissez le formulaire : votre demande sera préparée pour WhatsApp.</p></div>
+    <form id="orderForm">
+      <div><label for="name">Votre nom / entreprise</label><input id="name" required placeholder="Ex. Boutique Bernard"></div>
+      <div><label for="phone">Votre téléphone</label><input id="phone" required placeholder="07 xx xx xx xx"></div>
+      <div><label for="service">Service souhaité</label><select id="service"><option>Pack Découverte — 2 000 FCFA</option><option>Pack Visibilité — 8 000 FCFA</option><option>Pack Entreprise — 25 000 FCFA</option><option>Autre demande / devis</option></select></div>
+      <div><label for="network">Réseau social</label><select id="network"><option>TikTok</option><option>Facebook</option><option>Instagram</option><option>YouTube</option><option>WhatsApp</option><option>Plusieurs réseaux</option></select></div>
+      <div class="full"><label for="link">Lien de la page ou publication</label><input id="link" placeholder="Collez le lien ici"></div>
+      <div class="full"><label for="details">Votre objectif</label><textarea id="details" placeholder="Ex. faire connaître mon produit, attirer des clients, promouvoir un événement…"></textarea></div>
+      <button class="btn" type="submit">Préparer ma demande sur WhatsApp</button>
+    </form>
+  </section>
+</main>
+<footer><strong>IVOIRE BOOSTER 🇨🇮</strong><br>La visibilité qui aide les activités à grandir.<br><small>Site de démonstration — les coordonnées, offres, paiements et prestations doivent être confirmés avant lancement public.</small></footer>
+<script>
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const fields=['name','phone','service','network','link','details'];
+  const values=fields.map(id=>document.getElementById(id).value.trim());
+  const msg=`Bonjour Ivoire Booster, je souhaite commander une prestation.%0A%0ANom : ${encodeURIComponent(values[0])}%0ATéléphone : ${encodeURIComponent(values[1])}%0AOffre : ${encodeURIComponent(values[2])}%0ARéseau : ${encodeURIComponent(values[3])}%0ALien : ${encodeURIComponent(values[4])}%0AObjectif : ${encodeURIComponent(values[5])}`;
+  const whatsappNumber='22500000000'; // Remplacer par le numéro WhatsApp officiel, sans + ni espaces.
+  window.open(`https://wa.me/${whatsappNumber}?text=${msg}`,'_blank');
+});
+</script>
+</body>
+</html>
